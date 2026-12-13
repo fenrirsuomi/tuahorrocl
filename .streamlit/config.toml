@@ -1,6 +1,49 @@
-[theme]
-primaryColor = "#0F4C81"
-font = "sans serif"
-
 [server]
+enableStaticServing = true
 maxUploadSize = 50
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1E6B55"
+backgroundColor = "#F3F5F0"
+secondaryBackgroundColor = "#E6EBE4"
+textColor = "#14302A"
+linkColor = "#1E6B55"
+borderColor = "#D2DAD2"
+showWidgetBorder = true
+baseRadius = "0.35rem"
+baseFontSize = 16
+font = "Public Sans, system-ui, sans-serif"
+headingFont = "Bricolage Grotesque, Public Sans, sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+headingFontSizes = ["3rem", "1.9rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
+greenColor = "#1E6B55"
+redColor = "#B23A3A"
+yellowColor = "#9A6B00"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/PublicSans.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/PublicSans-Italic.woff2"
+weight = "100 900"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/fonts/Bricolage.woff2"
+weight = "200 800"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#E9EEE7"

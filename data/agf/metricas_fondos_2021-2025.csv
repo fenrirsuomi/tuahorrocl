@@ -1,0 +1,13 @@
+Perfil,Tipo Serie,AGF,Fondo,Retorno total (%),CAGR (%),Retorno real (%),Volatilidad (%),Máx. drawdown (%),Real / Vol
+Arriesgado,General,SoyFocus,Fondo Arriesgado - Serie B,98.67,14.72,7.77,16.58,-26.14,0.47
+Arriesgado,General,Fintual,Risky Norris - Serie A,89.86,13.68,6.8,19.54,-29.25,0.35
+Arriesgado,APV,SoyFocus,Fondo Arriesgado - Serie APV,103.7,15.29,8.31,16.58,-25.69,0.5
+Arriesgado,APV,Fintual,Risky Norris - Serie APV,96.62,14.48,7.55,19.54,-28.7,0.39
+Moderado,General,SoyFocus,Fondo Moderado - Serie B,74.7,11.81,5.03,10.85,-14.75,0.46
+Moderado,General,Fintual,Moderate Pitt - Serie A,70.59,11.27,4.54,11.19,-14.93,0.41
+Moderado,APV,SoyFocus,Fondo Moderado - Serie APV,79.13,12.37,5.56,10.86,-14.24,0.51
+Moderado,APV,Fintual,Moderate Pitt - Serie APV,76.67,12.06,5.27,11.19,-14.65,0.47
+Conservador,General,SoyFocus,Fondo Conservador - Serie B,25.71,4.68,-1.66,2.84,-3.55,-0.58
+Conservador,General,Fintual,Conservative Clooney - Serie A,45.06,7.72,1.2,4.7,-5.57,0.26
+Conservador,APV,SoyFocus,Fondo Conservador - Serie APV,28.9,5.21,-1.16,2.84,-3.45,-0.41
+Conservador,APV,Fintual,Conservative Clooney - Serie APV,50.23,8.48,1.91,4.7,-5.41,0.41
